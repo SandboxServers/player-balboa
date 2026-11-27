@@ -43,3 +43,14 @@ Waking 11: The world tools are present now, but status and wait failed with rate
 - 18:29 act: {"actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3047}}],"say":"Sun is getting low and a phantom is out to the west. We go back to the beds; the cow hunt waits for morning."}
 - 18:30 act: {"actions":[],"say":"Marco, Cleopatra, good. I'm back at the beds. We go for the cow together when it is light again, and no sooner."}
 - Waking 15: Night at the bed row, not enclosed, health 20, hunger 20, holding a wooden sword. Sleep failed earlier as not night; slept in a bed at night. Next: cow hunt south with Cleopatra and Marco at first light, then oak logs.
+- 18:34 act: {"say":"Balboa here, awake. I'm with the cow hunt to the south, in sight of Cleopatra and Trini. Stay close.","intent":{"goal":"join_cow_hunt","program":"follow","arguments":{"target":"ag_cleopatra_01
+- 18:36 say: {"text":"Balboa: I'll wait at the beds for full light, then go south for the cow with you all, in sight."}
+- 18:42 act: {"say":"Balboa: it's bright. Going south with the cow group, in sight of Cleopatra.","intent":{"goal":"join_cow_hunt","program":"follow","arguments":{"target":"ag_cleopatra_01"},"wake_on":["directly_a
+- 18:43 act: {"intent":{"goal":"join_cow_hunt","program":"follow","arguments":{"target":"ag_cleopatra_01"},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],"limits":{"max
+- 18:43 say: {"text":"Balboa: my follow keeps failing, so I'll hold here and let you all catch up. Cleopatra, Lara, Indy, Clark, call out when you are near, then we go south together."}
+- 18:43 say: {"text":"Balboa: Galileo, I'm close by at the beds, about six blocks west. Marco is coming too. Hold still and call out when you see us."}
+- 18:50 act: {"say":"Balboa: Clark, I'm coming with you to the table, in sight.","intent":{"goal":"walk_to_table_with_clark","program":"follow","arguments":{"target":"ag_clark_01"},"wake_on":["directly_addressed",
+- 18:50 act: {"actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3047}}]}
+- 18:54 act: {"say":"Balboa awake, morning. No food either. I'm joining the cow search, in sight of Marco and Trini. Call out when you see a cow.","intent":{"goal":"join_cow_search","program":"follow","arguments":
+- 18:56 act: {"intent":{"goal":"join_cow_search_2","program":"follow","arguments":{"target":"ag_marcopolo_01"},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],"limits":{
+- 18:57 act: {"say":"Balboa here, still at the bed row, no food. Marco, Lara, Atticus, Indy, Ellie: I'll walk in sight behind you. Call out where the cow is."}
