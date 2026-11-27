@@ -42,3 +42,4 @@ Waking 11: The world tools are present now, but status and wait failed with rate
 - 18:29 act: {"actions":[{"do":"goto","target":{"x":-945,"y":72,"z":-3030}}]}
 - 18:29 act: {"actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3047}}],"say":"Sun is getting low and a phantom is out to the west. We go back to the beds; the cow hunt waits for morning."}
 - 18:30 act: {"actions":[],"say":"Marco, Cleopatra, good. I'm back at the beds. We go for the cow together when it is light again, and no sooner."}
+- Waking 15: Night at the bed row, not enclosed, health 20, hunger 20, holding a wooden sword. Sleep failed earlier as not night; slept in a bed at night. Next: cow hunt south with Cleopatra and Marco at first light, then oak logs.
