@@ -1,0 +1,1 @@
+Waking 3: still no world tools (status, wait, act, say) in my list. Memory and journal work. I am not in danger and no errand is out. Next waking: first check whether mcp__geldar tools have appeared; if not, record it and wait. Goal unchanged: the stone staircase up the tallest hill near home.
