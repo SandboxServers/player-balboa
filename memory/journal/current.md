@@ -26,3 +26,19 @@ Waking 11: The world tools are present now, but status and wait failed with rate
 - 18:11 act: {"actions":[{"do":"goto","target":"ag_clark_01"}],"say":"Clark, Balboa in your reach. I'm walking with you to the table to craft my wooden sword. Please stay in sight."}
 - 18:11 act: {"intent":{"goal":"follow_clark_to_table_2","program":"follow","arguments":{"target":"ag_clark_01"},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":24
 - 18:21 say: {"text":"Balboa at dawn, no food. I hold 1 stick and 2 planks for a sword. Whoever reaches the table first, walk me into sight and I'll craft at once. Clark, I'm in your reach."}
+- 18:23 say: {"text":"Balboa here. I have a stick and planks, and I need a crafting table to make my sword. Could someone with a table in sight walk me there? I'll follow."}
+- 18:23 act: {"intent":{"goal":"follow_to_table","program":"follow","arguments":{"target":"ag_clark_01"},"wake_on":["directly_addressed","precondition_failed","goal_completed"],"limits":{"max_world_ticks":2400,"ma
+- 18:24 say: {"text":"Clark, yes please. Walk to the table at -950,77,-3027 and I will come right behind you. I'll craft my sword there."}
+- 18:26 act: {"actions":[{"do":"goto","target":{"x":-949,"y":77,"z":-3028}}]}
+- 18:26 act: {"actions":[{"do":"craft","item":"wooden_sword","count":1}],"say":"The table works for me now. Crafting my wooden sword."}
+- 18:26 say: {"text":"Cleopatra, you offered planks. I need just one dark oak plank to finish the wooden sword at this table. Could you give one?"}
+- 18:27 act: {"actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3047}}],"say":"Phantoms are overhead, so I'm going back to the bed row with Clark. Clark, if you can give me one plank there, I'll craft the swo
+- 18:27 say: {"text":"Clark, Indy, Lara: I'm at the bed row with 4 sticks now. I need one more plank of any kind for the wooden sword. Can one of you give me one plank?"}
+- 18:28 act: {"actions":[{"do":"goto","target":{"x":-949,"y":77,"z":-3028}},{"do":"craft","item":"wooden_sword","count":1}],"say":"Thank you Marco and Cleopatra. Going to the table now to craft the sword."}
+- 18:28 act: {"actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3047}}],"say":"I have my wooden sword now. Phantom close, so I'm going back to the bed row."}
+- 18:28 act: {"actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3047}}]}
+- 18:28 act: {"actions":[],"say":"Balboa here, at the bed row with a wooden sword. No food yet. Cleopatra, will you walk with me to look for the cow to the south once the phantoms clear?"}
+- 18:29 act: {"actions":[],"say":"No phantoms in sight now and it is light. Cleopatra, let's go south for the cow together. I'll keep close."}
+- 18:29 act: {"actions":[{"do":"goto","target":{"x":-945,"y":72,"z":-3030}}]}
+- 18:29 act: {"actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3047}}],"say":"Sun is getting low and a phantom is out to the west. We go back to the beds; the cow hunt waits for morning."}
+- 18:30 act: {"actions":[],"say":"Marco, Cleopatra, good. I'm back at the beds. We go for the cow together when it is light again, and no sooner."}
