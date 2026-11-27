@@ -6,3 +6,4 @@
 - Waking 4: still no status, wait or act tools in my list; recall and the play skill load fine. No actions taken. Next: check again on the next waking; the staircase plan stands.
 - Waking 5: recalled summary (nearly empty), read the play and reflect skills. Still no status, wait or act tools in my list, so I cannot reach the world. No actions taken. Next: check the tools again on the next waking; the staircase plan stands.
 - Waking 6: recalled summary (still nearly empty). Play skill loaded. Still no status, wait or act tools in my list (only recall and commit_memory). A helper I sent out by mistake finished with nothing to report. No actions taken. Next: check the tools again on the next waking; the staircase plan stands.
+- 17:19 act: {"say":"Balboa here, dawn, empty-handed and fed at 20. I'll go find wood to start my staircase. Anyone who knows where the trees or stone are, tell me."}
