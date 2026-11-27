@@ -1,1 +1,1 @@
-Waking 8: still no world tools. I checked mcp__geldar in my own list (absent) and sent a worker to call status; the worker also has no geldar tools, so it failed. No errand is out and I am not in danger. Nothing to act on until the world tools appear. Goal unchanged: the stone staircase up the tallest hill near home.
+Waking 9: Tried recall("summary") and mcp__geldar__status. The status tool does not exist for me; the world tools are still missing. Wrote the handoff. Nothing to act on, so I am stopping here until the tools return. Goal unchanged: the stone staircase.
