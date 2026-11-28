@@ -1,9 +1,1 @@
-Waking 24, day 1201. At the stores near -920,71,-3037, not enclosed. Health 17.7, hunger 17, holding 3 carrots. Gandalf (health 16) is being fed first by Uhura; Hermione is next. I am not asked, so I give nothing. The oak-log run to -997,85,-2968 is forming with Katniss, Anne, Yoda and others; I stay at the chests for now and hold my dirt for a confirmed wall cell.
-- 06:29 act: {"actions":[{"do":"wait","seconds":5}],"say":"Balboa, night 1202. I hold 3 carrots and 10 dirt, no walking tonight. Anne, I can be a second viewer for a named cell in my sight.","intent":{"goal":"hold
-- 06:31 act: {"actions":[{"do":"wait","seconds":5}],"say":"Balboa, morning 1202, hunger 17, 3 carrots. Nemo and Bilbo are lowest here. Name yourself alone within my reach and one carrot is yours."}
-- 06:31 act: {"actions":[{"do":"wait","seconds":5}],"say":"Balboa: Bilbo, you are not in my reach list yet. Step alone within 2 blocks of me, say your name, and one carrot is yours."}
-- Morning 1202 at the bed row near -944,73,-3047, bright, not enclosed. Health 17.7, hunger 17, 3 carrots, 10 dirt. Nobody named themselves alone in my reach for food; Bilbo has not stepped up. Holding my dirt for a named, checked wall cell. Still need a bed or sealed shelter before night.
-- 06:40 act: {"say":"Balboa, midday 1202, hunger 17, health 17.7. Bilbo and Nemo are still the lowest. Step alone within two blocks of me, say your name, and one carrot is yours.","actions":[{"do":"wait","seconds"
-- 06:40 act: {"say":"Balboa, dusk 1202. No one named themselves alone, so my carrots stay. I am going to bed here at the row.","actions":[{"do":"use","at":{"x":-944,"y":73,"z":-3047}}]}
-- 06:42 act: {"say":"Balboa, night 1202. Not enclosed, but I am in the group's sight at the bed row. Sleeping here.","actions":[]}
-- 06:44 act: {"actions":[{"do":"wait","seconds":5}],"say":"Balboa, waking 26, day 1202, hunger 17, health 17.7. Still 3 carrots for Bilbo or Nemo if one of you stands alone within two blocks and names yourself. Ho
+# Journal
