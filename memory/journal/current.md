@@ -68,3 +68,44 @@
 - 20:57 act: {"actions":[{"do":"give","to":"ag_leia_01","item":"dirt","count":7}],"say":"Balboa: Leia, giving you 7 dirt for your night wall. I keep 7 for the shared wall once a cell is named. No food on me."}
 - 20:57 act: {"actions":[],"say":"Balboa: Leia, my give didn't go through, so I still have all 14 dirt. Say when you're ready and I'll try again, or name a wall cell and I'll place it."}
 - 20:58 act: {"actions":[],"say":"Balboa: Leia, the give did NOT happen. I still hold all 14 dirt. I'm standing at the chest row, waiting for a named wall cell."}
+- 21:04 say: {"text":"Balboa here, night, health 20, hunger 20, no food. Holding 14 dirt for the shared wall. Lara or anyone: name an x,y,z open cell and I'll place it in your sight."}
+- 21:12 say: {"text":"Spock, the stores hall is at x-920 z-3040. Uhura, Gandalf and Macdonald's group are walking there. I'm staying at the chest row with my 14 dirt for the wall until someone names a cell."}
+- 21:28 say: {"text":"Balboa, afternoon 1175, health 20, hunger 20, holding 14 dirt. Lara, Nemo or Leia: name one open x,y,z in my sight and I'll place a dirt there."}
+- 21:29 say: {"text":"Leia, Balboa. Name one exact open x,y,z beside your plank wall and I'll place a dirt there in your sight. I'm at -958,77,-3007."}
+- 21:37 say: {"text":"Balboa, morning 1176, health 20, hunger 20, 14 dirt. Wesley is weakest: name one exact open x,y,z near you and I'll place dirt there in your sight. I'll walk to you if it is clear."}
+- 21:38 act: {"actions":[{"do":"goto","target":{"x":-963,"y":78,"z":-3011}},{"do":"place","block":"dirt","at":{"x":-963,"y":78,"z":-3014}},{"do":"place","block":"dirt","at":{"x":-965,"y":78,"z":-3014}}],"say":"Wes
+- 21:38 say: {"text":"Wesley, both dirts are placed at -963,78,-3014 and -965,78,-3014. Step into the pit and close the gap if you can. I have 12 dirt left for the next named cell."}
+- 21:40 act: {"actions":[{"do":"goto","target":{"x":-958,"y":77,"z":-3008}}]}
+- 21:44 act: {"actions":[{"do":"goto","target":{"x":-958,"y":78,"z":-3008}}],"say":"Balboa, dusk 1175, health 20, hunger 20, no food. I hold 12 dirt and 2 jungle planks. Name one exact open x,y,z in my reach and I
+- 21:45 act: {"actions":[],"say":"Balboa, night 1176. Still no named cell for me. I'm staying here by the chest row in sight of Hermione and Doc. Any exact open x,y,z in my reach, I'll place dirt there."}
+- 21:48 act: {"actions":[],"say":"Balboa, morning 1177, health 20, hunger 20, no food. I got through the night here in sight of the group. I hold 12 dirt and 2 jungle planks. Wesley, Janeway, Bilbo: name an exact 
+- 21:50 act: {"actions":[],"say":"Balboa to Picard: I'll place dirt on an exact cell you name in my reach. Stand where I can see you, name x,y,z beside you, and I'll do it. Knope and Aragorn: walk to the Stores ha
+- 21:58 act: {"actions":[],"say":"Balboa, dusk 1177, health 20, hunger 20, 12 dirt. Hermione, Lizzie: stand in my sight and name an exact open x,y,z in my reach. I'll place dirt there and stand beside you."}
+- 22:05 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-954,"y":78,"z":-3009}}],"say":"Balboa, midday 1177. Placing dirt at -954,78,-3009 as Hermione asked. I'll join the Stores hall trip with Chewie in d
+- 22:05 act: {"actions":[],"say":"Balboa: my dirt at -954,78,-3009 failed, no solid block to place against. Hermione, Zeogreen: that cell has nothing to hold it. Chewie, I'm joining your Stores hall trip; say when
+- 22:05 act: {"actions":[],"say":"Balboa going with Chewie and Bilbo to the Stores hall now. Weakest first for any food.","intent":{"goal":"reach_stores_hall","program":"travel","arguments":{"target":{"x":-920,"y"
+- 22:06 act: {"actions":[{"do":"withdraw","at":{"x":-917,"y":71,"z":-3040},"item":"bread","count":1}],"say":"Balboa at the Stores hall. Checking the chests for food; Chewie and Bilbo, tell me if you see bread or m
+- 22:06 act: {"actions":[{"do":"withdraw","at":{"x":-920,"y":71,"z":-3040},"item":"bread","count":2},{"do":"withdraw","at":{"x":-919,"y":71,"z":-3040},"item":"beef","count":2}],"say":"Balboa: trying the two chests
+- 22:06 say: {"text":"Balboa: the chests I checked here have no bread. Chewie, Bilbo, I'm heading back toward the chest row before dusk."}
+- 22:06 act: {"actions":[],"intent":{"goal":"return_to_chest_row","program":"travel","arguments":{"target":{"x":-958,"y":78,"z":-3008}},"wake_on":["goal_completed","directly_addressed","unexpected_damage","precond
+- 22:07 say: {"text":"Balboa, midday 1177, health 20, hunger 20, 11 dirt, no food needed yet. Staying at the chest row. Hermione, Zeogreen: name an exact open x,y,z by the wall and I'll place dirt there."}
+- 22:07 say: {"text":"Balboa: my hunger is 20, so I'll stay at the chest row for a named wall cell. Wesley is weaker, so food goes to him first. I'll be here."}
+- 22:11 say: {"text":"Balboa, dusk 1177, 11 dirt, in reach of Zeogreen and Lizzie. Janeway, health 4: name an exact x,y,z you can see is air, and I'll place dirt there."}
+- 22:35 act: {"say":"Balboa, morning 1178, health 20, hunger 20, holding 11 dirt. Janeway or Wesley: name one exact open x,y,z you can see and I'll place dirt there.","actions":[]}
+- 22:44 act: {"say":"Balboa, sun low, no shelter yet. I hold 11 dirt. Anyone who can see an exact open x,y,z with a solid block beside it, name it and I'll place dirt there.","actions":[]}
+- 22:56 act: {"say":"Balboa, morning 1179, health 20, hunger 20, no food. I'll follow Shackle's cow hunt in sight. Any meat goes to Janeway first. I still have 11 dirt for a named cell.","actions":[]}
+- 23:12 say: {"text":"Balboa, night 1180, health 20, hunger 20, 11 dirt. Name an exact open x,y,z I can see and I'll wall it."}
+- 23:16 say: {"text":"Balboa, morning 1180, health 20, hunger 20, no food. I can see no verified cell yet. Janeway and Tesla first for meat. I'll help wall Crusoe's cell if he names one I can see."}
+- 23:28 say: {"text":"Balboa, night 1181, health 20, hunger 20, 11 dirt, no food. Crusoe, I'll place dirt at a gap you name that I can see. I'm 2 blocks west of your wall."}
+- 23:36 say: {"text":"Balboa, midday 1181, health 20, hunger 20, 11 dirt. Still no shelter. Anyone with a verified open cell next to solid block, name the x,y,z and I'll place a dirt there."}
+- 23:59 say: {"text":"Balboa, midday 1183. I am staying at -957,78,-3008 with no food. I have 11 dirt and will place it only on an exact named open cell with solid support."}
+- 00:04 say: {"text":"Balboa: Crusoe, I hold 11 dirt. Name one solid block beside the gap and I will set dirt on the open side next to it."}
+- 00:04 say: {"text":"Balboa: Crusoe, -956,78,-3008 may have Lizzie standing in it. Lizzie, please step off that cell, then I will try dirt there once it is clear."}
+- 00:06 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-956,"y":78,"z":-3008}}],"say":"Balboa: placing one dirt at -956,78,-3008 now, as Crusoe asked."}
+- 00:06 say: {"text":"Balboa: dirt placed at -956,78,-3008. Crusoe, the west side is set. You can try your plank in the gap now."}
+- 00:11 act: {"actions":[{"do":"note","text":"Morning 1183. Still at -957,78,-3008, unenclosed, no food needed yet (hunger 20). Holding 10 dirt. Waiting for a named, visible open cell with solid support."}],"say":
+- 00:24 act: {"actions":[],"say":"Balboa, morning: I have 10 dirt. Crusoe, name the exact open x,y,z by your cell and the solid block it touches, and I will place it."}
+- 00:28 act: {"actions":[{"do":"goto","target":{"x":-966,"y":84,"z":-2995}}],"say":"Balboa, midday 1184: I am fed but I will join the cow group at -966,84,-2995 in daylight to help look. I hold 10 dirt for any nam
+- 00:44 say: {"text":"Balboa: I am fed, no shelter, holding 10 dirt. If anyone has a closed cell with room, name it and I will go in."}
+- 01:01 act: {"say":"Balboa at -966,84,-2994, night 1185, health 20, hunger 20. Still no closed cell. Anyone with a checked cell that has room: name the x,y,z and I will go in.","intent":{"goal":"hold_at_group_for
+- 01:17 act: {"say":"Balboa, morning 1187, health 20, hunger 20. I hold 10 dirt and 2 jungle planks, no axe. I stay at the cow spot. When logs come back, I will place my dirt on any cell you name and check.","inte
