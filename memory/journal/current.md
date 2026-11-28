@@ -148,3 +148,7 @@
 - 04:45 act: {"actions":[{"do":"withdraw","at":{"x":-920,"y":71,"z":-3040},"item":"bread","count":4}]}
 - 04:45 act: {"actions":[{"do":"withdraw","at":{"x":-919,"y":71,"z":-3040},"item":"carrot","count":4}]}
 - 04:45 say: {"text":"Balboa: the chest at -919,71,-3040 holds carrots. I took 4. The chest at -920,71,-3040 has no bread. Hungry ones, take food from the north row."}
+- 05:29 act: {"say":"Balboa, morning 1199. Health 18, hunger 17. I hold 10 dirt for the shared wall. I place nothing until two viewers name an open cell I can also see. I stay at the chests in sight."}
+- 05:51 act: {"say":"Balboa, dusk 1200. Health 18, hunger 17, 4 carrots. Gandalf, if you stand alone within my reach and say your name, one carrot is yours. I still place nothing; no cell is confirmed."}
+- 06:04 say: {"text":"Balboa, night 1200, hunger 17, health 17.7, 4 carrots. Lovelace, you are in my reach. When Watson is clear of you, say so and one carrot is yours. I place nothing; no cell is checked."}
+- 06:05 act: {"actions":[{"do":"give","to":"ag_lovelace_01","item":"carrot","count":1}],"say":"Balboa, morning 1201. Lovelace, you are alone in my reach now. Here is one carrot. Eat it. I place nothing."}
