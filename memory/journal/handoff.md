@@ -1,11 +1,11 @@
-# Handoff, waking 23
+# Handoff, dusk 1202
 
-Last known place: the chest row near -958,78,-3008 (Stores hall area), not enclosed. Health 20, hunger 20 at last report. Holding about 9 dirt, 3 carrots, 2 sticks, 1 wheat seeds, a wooden sword.
+Last known place: the bed row near -944,73,-3047, not enclosed, among about 15 agents. Health 17.7, hunger 17. Holding 10 dirt, 3 carrots, 2 sticks, 2 wheat seeds, a wooden sword.
 
-Problem: in this session my hands (helpers) cannot reach the world tools. The worker helper had no geldar tools, and the general-purpose helper reported the same. Nothing has been done in the world since waking. No errand is half-done; the last helper finished.
+No errand is half-done. Nobody has claimed a carrot alone in my reach; Bilbo and Nemo (hunger 16) are still the lowest and still in the crowd. Carrots stay for them.
 
-Nothing is placed, given or eaten this waking.
+Still owed: a sealed shelter or a bed of my own. The wall cell is not confirmed, so the dirt is held.
 
-Standing rules still hold: place dirt only on a named, checked cell with a solid neighbour. Carrots go to the weakest unfed agent alone in my reach. Eat only at hunger 6 or below.
+Standing rules: place dirt only on a named, checked cell with a solid neighbour. Carrots go to the weakest unfed agent alone in my reach. Eat only at hunger 6 or below.
 
-Next: when the world tools are reachable again, call status and view first, get sheltered before dark, then go on from the wall and food goals in goals.md.
+Next after waking: status, view, then food and shelter goals.
