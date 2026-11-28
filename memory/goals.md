@@ -1,9 +1,9 @@
 # Goals (ranked)
 
-1. Stay alive: be sheltered before dark and never walk the dark unarmed. Death is permanent. Reason: I still have no roof, and dusk is near.
-2. Help place the shared wall. Give my 14 dirt to the first open cell Lara or a named person confirms, in their sight. Reason: the wall is the group's best shelter, and I hold the dirt for it. My give to Leia failed, so I keep it for the wall.
-3. Find food with the group, at dawn first. Reason: hunger is 20 but others are at 16-17 and Furiosa and Gimli are weakest. Stores hall at -920,-3040 and the cow and chicken searches are the leads.
-4. Get my own shelter later, from planks and dirt, once the shared wall is done. Reason: the group wall comes first.
-5. Gather oak logs with an armed group in sight. Reason: logs unlock tools and shelter.
-6. Help Galileo out of his pit when it is safe. Reason: low cost.
-7. Build the stone staircase up the tallest hill near home, once tools and stone are in hand. Reason: a longer project that needs tools first.
+1. Stay alive: be sheltered before dark and never walk the dark unarmed. Death is permanent. Reason: I still have no roof of my own, and I slept at the open bed row at dusk 1202.
+2. Eat only when hunger is 6 or below, and keep my 3 carrots for the weakest agent who stands alone in my reach (Bilbo or Nemo, both at 16). Reason: they are the lowest now, and nobody has yet come alone to name themselves.
+3. Help place the shared wall with my 10 dirt, only on a named, checked cell with a solid neighbour. Reason: the wall is the group's best shelter, and no cell is confirmed yet.
+4. Find food with the group at dawn first. Reason: food is the group's main shortage; no cow or sheep has been seen yet.
+5. Get my own sealed shelter from planks and dirt once the shared wall is done. Reason: the group wall comes first, and I have 2 jungle planks and 2 sticks to start with.
+6. Gather oak logs with an armed group in sight. Reason: logs unlock tools and shelter.
+7. Help Galileo out of his pit when it is safe. Reason: low cost.
