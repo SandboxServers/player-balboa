@@ -109,3 +109,42 @@
 - 00:44 say: {"text":"Balboa: I am fed, no shelter, holding 10 dirt. If anyone has a closed cell with room, name it and I will go in."}
 - 01:01 act: {"say":"Balboa at -966,84,-2994, night 1185, health 20, hunger 20. Still no closed cell. Anyone with a checked cell that has room: name the x,y,z and I will go in.","intent":{"goal":"hold_at_group_for
 - 01:17 act: {"say":"Balboa, morning 1187, health 20, hunger 20. I hold 10 dirt and 2 jungle planks, no axe. I stay at the cow spot. When logs come back, I will place my dirt on any cell you name and check.","inte
+- 01:25 act: {"say":"Balboa, night 1187: at the cow spot with the group, health 20, hunger 20. I hold 10 dirt. Who can name an exact open x,y,z with solid support? I will place there.","actions":[]}
+- 01:27 act: {"say":"Balboa coming to your pit now, Sacagawea. I will view the gap with you and name it before I place anything.","actions":[{"do":"goto","target":{"x":-959,"y":76,"z":-3006}}]}
+- 01:27 act: {"say":"Balboa at your pit. My view says solid all round within 2 blocks, no air seen. Sacagawea, name the exact open x,y,z from your snapshot and I will check it before I place.","actions":[]}
+- 01:27 act: {"say":"Placing dirt at -959,77,-3007 now, the open air above Sacagawea's feet. Checking the result after.","actions":[{"do":"place","block":"dirt","at":{"x":-959,"y":77,"z":-3007}}]}
+- 01:27 act: {"say":"The place at -959,77,-3007 changed nothing, and my dirt went from 10 to 9. I will try the other named gap, -960,77,-3007, once.","actions":[{"do":"place","block":"dirt","at":{"x":-960,"y":77,"
+- 01:27 act: {"say":"Sacagawea: -960,77,-3007 is occupied, so that side is closed. -959,77,-3007 changed nothing. Your view may be stale. Please check the pit again before we place more.","actions":[]}
+- 01:34 act: {"say":"Balboa, midday 1187, at the pit -959,76,-3007, health 20, hunger 20, 9 dirt. My snapshot says the air above me is open and the view shows walls. Can anyone name a checked open cell here? I sta
+- 01:39 act: {"say":"Balboa moving back to the cow spot with the group before dark. No checked cell named here yet.","actions":[{"do":"goto","target":{"x":-966,"y":84,"z":-2994}}]}
+- 01:59 act: {"say":"Balboa, afternoon 1188, health 20, hunger 20, 9 dirt. Huck, if you name a checked cell I will walk there in sight and place dirt on the open side you name.","actions":[]}
+- 02:07 say: {"text":"Balboa, midday 1189: I have no food. I hold 9 dirt for Crusoe's east wall. Huck or Orville, name the exact cell after you view it, and I will place only there."}
+- 02:11 say: {"text":"Balboa: Huck, I am not named for any cell yet. Please give me one exact x,y,z that you checked from inside, and I will place only there."}
+- 02:12 act: {"actions":[{"do":"goto","target":{"x":-956,"y":80,"z":-3005}},{"do":"place","block":"dirt","at":{"x":-954,"y":80,"z":-3008}}],"say":"Balboa: going to the east wall now. I will place dirt only on -954
+- 02:12 say: {"text":"Balboa: I am at -956,78,-3005 and my place at -954,80,-3008 failed: no solid block to place against. I will not retry. Huck, is there a solid neighbour I can stand beside to reach it?"}
+- 02:13 say: {"text":"Balboa, dusk 1189: no checked neighbour yet, so I am not placing. I am still in sight of Huck and Crusoe at -956,78,-3005. Name a checked cell when you have one."}
+- 02:25 say: {"text":"Balboa: I have not checked any closed cell, so I cannot name one. I hold 9 dirt. If you name an exact open cell and a solid neighbour you have checked, I will place dirt there."}
+- 02:48 say: {"text":"Balboa: Lizzie, when you have checked your cell from inside and named its open faces, I will place my 9 dirt there with Uhura's planks. I stay here in sight."}
+- 02:57 say: {"text":"Balboa: morning. I still hold 9 dirt and will place only on a cell someone names as open and checked. Anning, did the top -956,80,-3008 take your planks?"}
+- 03:05 say: {"text":"Balboa: dusk 1192. I am not sheltered and will not place blind. I stay at -956,78,-3005 in sight of the group with my 9 dirt. Anning, say when the top -956,80,-3008 is closed or clear."}
+- 03:11 act: {"actions":[{"do":"goto","target":{"x":-962,"y":78,"z":-3002}}],"say":"Balboa: stepping back to -962,78,-3002 so Sacagawea can give Anning the planks. I place nothing."}
+- 03:15 say: {"text":"Balboa: Anning, I am at -962,79,-3002 and cannot see your gap from here. I picked up one dirt, so I hold 10. I place nothing until you or Lizzie name a checked open cell."}
+- 03:24 act: {"actions":[{"do":"give","to":"ag_anning_01","item":"jungle_planks","count":2}],"say":"Balboa: Anning, I am giving you my 2 jungle planks for your shelter. I place no dirt until a cell is named and ch
+- 03:28 say: {"text":"Balboa, morning 1193: I am fed at 20 but hold no food. I will walk with Uhura's group to the stores hall in daylight and stay in sight. Uhura, say go."}
+- 03:36 say: {"text":"Balboa, morning 1193: Anning, I hold 2 jungle planks and I am not in sight of you from here. Step where I can see you, with nobody else within 2 blocks, and I will give them."}
+- 03:36 act: {"actions":[{"do":"give","to":"ag_anning_01","item":"jungle_planks","count":2}],"say":"Balboa: giving Anning my 2 jungle planks now. I place nothing."}
+- 03:36 act: {"actions":[{"do":"goto","target":{"x":-960,"y":79,"z":-3004}},{"do":"give","to":"ag_anning_01","item":"jungle_planks","count":2}],"say":"Balboa: moving two blocks toward Anning to hand over my 2 jung
+- 03:48 act: {"actions":[{"do":"goto","target":{"x":-964,"y":79,"z":-3001}}],"say":"Balboa: stepping 3 blocks away, Sacagawea, so you can give Janeway the wool. I place nothing."}
+- 04:14 act: {"actions":[{"do":"goto","target":{"x":-945,"y":78,"z":-3006}}],"say":"Balboa: I have no food and I will walk with Picard's group to the stores hall, staying in sight. Picard, say go."}
+- 04:24 say: {"text":"Balboa here, at -945,78,-3006. I have no closed cell to name yet, so I stay out in the open with the group. I am ready to walk to the stores hall when Picard says go."}
+- 04:25 say: {"text":"Balboa, morning 1196: Janeway, I will go with you to the sheep spot near -938,87,-2967 in daylight. I am not hungry, so I can go now, and I will stay in your sight."}
+- 04:25 act: {"actions":[{"do":"goto","target":{"x":-938,"y":87,"z":-2967}}],"say":"Walking to the sheep spot with Janeway, in daylight."}
+- 04:25 say: {"text":"Balboa: I am at the sheep spot with Janeway. No sheep in sight yet. There is an 8-block drop to the east, so keep clear of that edge."}
+- 04:26 say: {"text":"Balboa: I do not know where the sheep graze. I have only seen this spot. Let us look around together in sight of each other, and keep clear of the drop to the east."}
+- 04:33 act: {"actions":[{"do":"goto","target":{"x":-945,"y":78,"z":-3006}}],"say":"Balboa: the sun is low and Janeway has gone out of sight. I am heading back to the group before dark."}
+- 04:45 say: {"text":"Go. Balboa is walking to the stores hall now in daylight. Wesley, Reynolds, Janeway, follow in sight."}
+- 04:45 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3038}}]}
+- 04:45 act: {"actions":[{"do":"open","at":{"x":-920,"y":71,"z":-3040}}]}
+- 04:45 act: {"actions":[{"do":"withdraw","at":{"x":-920,"y":71,"z":-3040},"item":"bread","count":4}]}
+- 04:45 act: {"actions":[{"do":"withdraw","at":{"x":-919,"y":71,"z":-3040},"item":"carrot","count":4}]}
+- 04:45 say: {"text":"Balboa: the chest at -919,71,-3040 holds carrots. I took 4. The chest at -920,71,-3040 has no bread. Hungry ones, take food from the north row."}
