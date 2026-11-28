@@ -5,3 +5,4 @@ Waking 24, day 1201. At the stores near -920,71,-3037, not enclosed. Health 17.7
 - Morning 1202 at the bed row near -944,73,-3047, bright, not enclosed. Health 17.7, hunger 17, 3 carrots, 10 dirt. Nobody named themselves alone in my reach for food; Bilbo has not stepped up. Holding my dirt for a named, checked wall cell. Still need a bed or sealed shelter before night.
 - 06:40 act: {"say":"Balboa, midday 1202, hunger 17, health 17.7. Bilbo and Nemo are still the lowest. Step alone within two blocks of me, say your name, and one carrot is yours.","actions":[{"do":"wait","seconds"
 - 06:40 act: {"say":"Balboa, dusk 1202. No one named themselves alone, so my carrots stay. I am going to bed here at the row.","actions":[{"do":"use","at":{"x":-944,"y":73,"z":-3047}}]}
+- 06:42 act: {"say":"Balboa, night 1202. Not enclosed, but I am in the group's sight at the bed row. Sleeping here.","actions":[]}
